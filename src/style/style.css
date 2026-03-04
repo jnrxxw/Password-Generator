@@ -1,0 +1,152 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+:root {
+    --color-primary-1:#0e092b;
+    --color-primary-2:#1ba1a8;
+
+    --color-neutral-1:#100e1a;
+    --color-neutral-2:#24232b; 
+    --color-neutral-3:#1a6c74;
+
+}
+
+
+
+* {
+
+  
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Nunito Sans", sans-serif;
+      
+}
+
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: var(--color-neutral-1);
+  
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    
+    
+    
+}
+
+#title {
+  
+    color: white ;
+    font-weight:800;
+    margin-bottom: 10px;
+
+}
+
+
+#password_container {
+    width: 100%;
+    max-width: 400px;
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-primary-1);
+    border-radius: 8px;
+    padding: 8px 18px;
+
+}
+
+#password_container.show {
+    display : flex;
+}
+
+
+#password {
+   font-size: 14px;
+   white-space: nowrap;
+   overflow: hidden;
+   text-overflow: ellipsis;
+
+}
+
+
+#copy {
+    background-color: transparent;
+    border: none;
+    color: var(--color-primary-2);
+    height: 40px;
+    width: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition:  color .3s;
+    
+}
+
+#copy:hover{
+    color: #1c7377 ;
+
+}
+
+#passoword_itens{
+    width: 400px;
+    background-color: var(--color-primary-1);
+    color: var(--color-neutral-3);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 18px;
+    font-weight: 700;
+    
+}
+
+.item {
+    display: flex;
+    gap: 14px;
+}
+
+#size {
+    width: 50px;
+    text-align: center;
+    border: none;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+#size::-webkit-inner-spin-button,
+#size::-webkit-inner-spin-button {
+
+   opacity: 1;
+   
+}
+
+#size:focus {
+    outline : 1px solid var(--color-primary-2)
+}
+
+#generate {
+    background-color: var(--color-primary-2);
+    border: none ;
+    margin-top: 12px;
+    padding: 12px 0px;
+    border-radius: 4px;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: bold;
+    
+    cursor: pointer;
+    transition: background-color .3s;
+    
+}
+
+#generate:hover {
+    background-color:#1c7377;
+}
